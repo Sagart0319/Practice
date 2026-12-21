@@ -1,1 +1,3 @@
-hello word
+Hello word
+Hello Git
+how are you
